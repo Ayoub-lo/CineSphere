@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - CineSphere</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/css/dashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <img src="../public/logo.png" alt="logo" />
+          <span>CineSphere</span>
+        </div>
+        <nav class="sidebar-menu">
+          <a href="dashboard.html" class="active"
+            ><i class="fa-solid fa-table-columns"></i> Dashboard</a
+          >
+          <a href="#"><i class="fa-solid fa-film"></i> Films</a>
+          <a href="#"><i class="fa-solid fa-layer-group"></i> Catégories</a>
+          <a href="#"><i class="fa-solid fa-star"></i> Avis</a>
+          <a href="#"><i class="fa-solid fa-clapperboard"></i> A la une</a>
+          <a href="#"><i class="fa-solid fa-chart-line"></i> Rapports</a>
+          <a href="#"><i class="fa-solid fa-gear"></i> Parametres</a>
+        </nav>
+
+        <!-- profil -->
+        <div class="sideprofile">
+          <img src="https://i.pravatar.cc/80?img=12" alt="avatar" />
+          <div>
+            <p class="pnom">Admin User</p>
+            <p class="prol">Administrateur</p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- content -->
+      <main class="dashboard-content">
+        <!-- header + search -->
+        <header class="dashboard-header">
+          <div class="page-title">
+            <h1>Dashboard</h1>
+            <p>Vue d'ensemble de la plateforme</p>
+          </div>
+          <div class="head-right">
+            <div class="searchbox">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" placeholder="Rechercher un film..." />
+            </div>
+            <button class="iconbtn"><i class="fa-solid fa-bell"></i></button>
+            <button class="iconbtn">
+              <i class="fa-solid fa-envelope"></i>
+            </button>
+          </div>
+        </header>
+
+        <!-- statss -->
+        <section class="stats">
+          <div class="stat-card">
+            <div class="stat-icon blue"><i class="fa-solid fa-film"></i></div>
+            <div class="stat-info">
+              <p>Total Films</p>
+              <h3>4,250</h3>
+              <span class="stat-up"
+                ><i class="fa-solid fa-arrow-up"></i> 12% ce mois</span
+              >
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon green"><i class="fa-solid fa-users"></i></div>
+            <div class="stat-info">
+              <p>Utilisateurs Actifs</p>
+              <h3>125,430</h3>
+              <span class="stat-up"
+                ><i class="fa-solid fa-arrow-up"></i> 8% ce mois</span
+              >
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon yellow"><i class="fa-solid fa-star"></i></div>
+            <div class="stat-info">
+              <p>Total Avis</p>
+              <h3>89,256</h3>
+              <span class="stat-down"
+                ><i class="fa-solid fa-arrow-down"></i> 3% ce mois</span
+              >
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon purple">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <div class="stat-info">
+              <p>Catégories</p>
+              <h3>24</h3>
+              <span class="stat-up"
+                ><i class="fa-solid fa-arrow-up"></i> 2 ajoutés</span
+              >
+            </div>
+          </div>
+        </section>
+
+        <!-- chart + top -->
+        <section class="dash-grid">
+          <!-- pie chart -->
+          <div class="chart-box">
+            <div class="box-head">
+              <h2>Films par Catégorie</h2>
+              <span class="badge-gris">6 catégories</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="chartCateg"></canvas>
+            </div>
+          </div>
+
+          <!-- top films -->
+          <div class="topfilms">
+            <div class="box-head">
+              <h2>Top Films Notés</h2>
+              <a href="#" class="voir-tout">Voir tout</a>
+            </div>
+            <ul class="topliste">
+              <li>
+                <span class="rank">1</span>
+                <div class="infofilm">
+                  <p class="tt">The Dark Knight</p>
+                  <p class="gen">Action, Crime</p>
+                </div>
+                <span class="note"><i class="fa-solid fa-star"></i> 9.0</span>
+              </li>
+              <li>
+                <span class="rank">2</span>
+                <div class="infofilm">
+                  <p class="tt">Interstellar</p>
+                  <p class="gen">Aventure, Drame</p>
+                </div>
+                <span class="note"><i class="fa-solid fa-star"></i> 8.6</span>
+              </li>
+              <li>
+                <span class="rank">3</span>
+                <div class="infofilm">
+                  <p class="tt">Oppenheimer</p>
+                  <p class="gen">Biographie, Drame</p>
+                </div>
+                <span class="note"><i class="fa-solid fa-star"></i> 8.8</span>
+              </li>
+              <li>
+                <span class="rank">4</span>
+                <div class="infofilm">
+                  <p class="tt">Inception</p>
+                  <p class="gen">Action, Sci-Fi</p>
+                </div>
+                <span class="note"><i class="fa-solid fa-star"></i> 8.8</span>
+              </li>
+              <li>
+                <span class="rank">5</span>
+                <div class="infofilm">
+                  <p class="tt">John Wick 4</p>
+                  <p class="gen">Action, Thriller</p>
+                </div>
+                <span class="note"><i class="fa-solid fa-star"></i> 7.7</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 2nd chart + actions -->
+        <section class="dash-grid">
+          <!-- bar chart -->
+          <div class="chart-box">
+            <div class="box-head">
+              <h2>Vues Mensuelles</h2>
+              <span class="badge-gris">2024</span>
+            </div>
+            <div class="chart-wrap">
+              <canvas id="chartVues"></canvas>
+            </div>
+          </div>
+
+          <!-- actions rapides -->
+          <div class="quick-actions">
+            <div class="box-head">
+              <h2>Actions Rapides</h2>
+            </div>
+            <button class="action-btn">
+              <i class="fa-solid fa-plus"></i> Ajouter un Film
+            </button>
+            <button class="action-btn">
+              <i class="fa-solid fa-layer-group"></i> Ajouter une Catégorie
+            </button>
+            <button class="action-btn">
+              <i class="fa-solid fa-star"></i> Gerer les Avis
+            </button>
+            <button class="action-btn">
+              <i class="fa-solid fa-file-export"></i> Generer un Rapport
+            </button>
+            <button class="action-btn red">
+              <i class="fa-solid fa-trash"></i> Voir Corbeille
+            </button>
+          </div>
+        </section>
+
+        <!-- table -->
+        <section class="table-box">
+          <div class="box-head">
+            <h2>Films Récents</h2>
+            <a href="#" class="voir-tout">Voir tout</a>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Titre</th>
+                  <th>Genre</th>
+                  <th>Date de Sortie</th>
+                  <th>Note</th>
+                  <th>Statut</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#1001</td>
+                  <td>Oppenheimer</td>
+                  <td>Biographie, Drame</td>
+                  <td>21 Jul 2023</td>
+                  <td><i class="fa-solid fa-star"></i>8.8</td>
+                  <td><span class="tag green">Publié</span></td>
+                </tr>
+                <tr>
+                  <td>#1002</td>
+                  <td>Interstellar</td>
+                  <td>Aventure, Drame</td>
+                  <td>07 Nov 2014</td>
+                  <td><i class="fa-solid fa-star"></i>8.6</td>
+                  <td><span class="tag blue">En Attente</span></td>
+                </tr>
+                <tr>
+                  <td>#1003</td>
+                  <td>The Dark Knight</td>
+                  <td>Action, Crime</td>
+                  <td>18 Jul 2008</td>
+                  <td><i class="fa-solid fa-star"></i>9.0</td>
+                  <td><span class="tag green">Publié</span></td>
+                </tr>
+                <tr>
+                  <td>#1004</td>
+                  <td>Inception</td>
+                  <td>Action, Sci-Fi</td>
+                  <td>16 Jul 2010</td>
+                  <td><i class="fa-solid fa-star"></i>8.8</td>
+                  <td><span class="tag green">Publié</span></td>
+                </tr>
+                <tr>
+                  <td>#1005</td>
+                  <td>John Wick 4</td>
+                  <td>Action, Thriller</td>
+                  <td>24 Mar 2023</td>
+                  <td><i class="fa-solid fa-star"></i>7.7</td>
+                  <td><span class="tag yellow">Brouillon</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- activity -->
+        <section class="activite-box">
+          <div class="box-head">
+            <h2>Activité Récente</h2>
+          </div>
+          <ul class="timeline">
+            <li>
+              <span class="dot blue"></span>
+              <div class="tcontent">
+                <p><b>Admin</b> a ajouté le film <b>"Dune Part Two"</b></p>
+                <span class="tdate">Il y a 5 min</span>
+              </div>
+            </li>
+            <li>
+              <span class="dot green"></span>
+              <div class="tcontent">
+                <p>
+                  <b>Marie Dupont</b> a laissé un avis 5 étoiles sur
+                  <b>"Oppenheimer"</b>
+                </p>
+                <span class="tdate">Il y a 32 min</span>
+              </div>
+            </li>
+            <li>
+              <span class="dot yellow"></span>
+              <div class="tcontent">
+                <p><b>Pierre Martin</b> a créé un compte utilisateur</p>
+                <span class="tdate">Il y a 1 heure</span>
+              </div>
+            </li>
+            <li>
+              <span class="dot purple"></span>
+              <div class="tcontent">
+                <p>
+                  <b>Admin</b> a modifié la catégorie <b>"Science-Fiction"</b>
+                </p>
+                <span class="tdate">Il y a 3 heures</span>
+              </div>
+            </li>
+            <li>
+              <span class="dot red"></span>
+              <div class="tcontent">
+                <p><b>Admin</b> a supprimé le film <b>"Film Test 123"</b></p>
+                <span class="tdate">Hier</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <!-- chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+      // pie chart categories
+      var ctx1 = document.getElementById("chartCateg");
+      var monChart1 = new Chart(ctx1, {
+        type: "pie",
+        data: {
+          labels: ["Action", "Comédie", "Drame", "Sci-Fi", "Horreur", "Autre"],
+          datasets: [
+            {
+              data: [35, 25, 20, 10, 5, 5],
+              backgroundColor: [
+                "#6C4CFF",
+                "#00C8FF",
+                "#FFC247",
+                "#22C55E",
+                "#FF5252",
+                "#8B5CFF",
+              ],
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: "right" },
+          },
+        },
+      });
+
+      // bar chart vues
+      var ctx2 = document.getElementById("chartVues");
+      var monChart2 = new Chart(ctx2, {
+        type: "bar",
+        data: {
+          labels: ["Jan", "Fev", "Mar", "Avr", "Mai", "Juin", "Juil", "Aout"],
+          datasets: [
+            {
+              label: "Vues (en milliers)",
+              data: [120, 150, 180, 200, 240, 220, 280, 310],
+              backgroundColor: "#6C4CFF",
+              borderRadius: 6,
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

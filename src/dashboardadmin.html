@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>dashboard</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/css/dashboardadmin.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/x-icon" href="/public/logoicon.svg" />
+  </head>
+  <body>
+    <!-- <div class="container"> -->
+    <div class="dashboard">
+      <button class="menu-toggle">
+        <i id="bar" class="fa-solid fa-bars"></i>
+      </button>
+      <aside class="sidebar">
+        <div class="logo">
+          <img src="/public/logo.png" alt="" />
+          <span>CineSphere</span>
+        </div>
+
+        <nav class="sidebar-menu">
+          <a href="#">
+            <i class="fa-solid fa-table-columns"></i>
+            Dashboard
+          </a>
+
+          <a href="#" class="active">
+            <i class="fa-solid fa-film"></i>
+            Movies
+          </a>
+
+          <a href="#">
+            <i class="fa-solid fa-layer-group"></i>
+            Categories
+          </a>
+
+          <a href="#">
+            <i class="fa-solid fa-star"></i>
+            Reviews
+          </a>
+
+          <a href="#">
+            <i class="fa-solid fa-clapperboard"></i>
+            Featured Content
+          </a>
+
+          <a href="#">
+            <i class="fa-solid fa-chart-line"></i>
+            Reports
+          </a>
+
+          <a href="#">
+            <i class="fa-solid fa-gear"></i>
+            Settings
+          </a>
+        </nav>
+      </aside>
+      <div class="sidebar-overlay"></div>
+      <main class="dashboard-content">
+        <header class="dashboard-header">
+          <div class="header-top">
+            <div class="page-title">
+              <h1>Movie Management</h1>
+              <p>Dashboard / Movies</p>
+            </div>
+          </div>
+
+          <div class="header-bottom">
+            <div class="header-left">
+              <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text" placeholder="Search movies by title..." />
+              </div>
+
+              <select class="genre-filter">
+                <option>Filter By Genre</option>
+                <option>Action</option>
+                <option>Drama</option>
+                <option>Sci-Fi</option>
+                <option>Thriller</option>
+              </select>
+            </div>
+
+            <div class="header-right">
+              <button class="btn-export">
+                <!-- <i class="fa-solid fa-file-export"></i> -->
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                Export
+              </button>
+
+              <button class="btn-add">
+                <i class="fa-solid fa-plus"></i>
+
+                Add Movie
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <section class="stats">
+          <div class="stat-card">
+            <div class="stat-icon blue">
+              <i class="fa-solid fa-film"></i>
+            </div>
+
+            <div class="stat-info">
+              <p>Total Movies</p>
+              <h3>4,250</h3>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon green">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+
+            <div class="stat-info">
+              <p>Published</p>
+              <h3>3,850</h3>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon yellow">
+              <i class="fa-solid fa-calendar-days"></i>
+            </div>
+
+            <div class="stat-info">
+              <p>Upcoming</p>
+              <h3>250</h3>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon red">
+              <!-- <i class="fa-solid fa-file-pen"></i> -->
+              <i class="fa-brands fa-firstdraft"></i>
+            </div>
+
+            <div class="stat-info">
+              <p>Draft</p>
+              <h3>150</h3>
+            </div>
+          </div>
+        </section>
+
+        <section class="table-media">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+
+                <th>Poster</th>
+
+                <th>Title</th>
+
+                <th>Genre</th>
+
+                <th>Release Date</th>
+
+                <th>Rating</th>
+
+                <th>Status</th>
+
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>#1001</td>
+
+                <td>
+                  <img
+                    src="/public/movies-poster/Untitled design (14).jpg"
+                    class="movie-thumb"
+                    alt=""
+                  />
+                </td>
+
+                <td>Oppenheimer</td>
+
+                <td>Biography, Drama</td>
+
+                <td>21 Jul 2023</td>
+
+                <td>
+                  <i class="fa-solid fa-star"></i>
+
+                  8.8
+                </td>
+
+                <td>
+                  <span class="published"> Published </span>
+                </td>
+
+                <td>
+                  <div class="actions">
+                    <button>
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-pen"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-trash"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#1002</td>
+
+                <td>
+                  <img
+                    src="/public/movies-poster/Untitled design (15).jpg"
+                    class="movie-thumb"
+                    alt=""
+                  />
+                </td>
+
+                <td>Interstellar</td>
+
+                <td>Adventure, Drama</td>
+
+                <td>07 Nov 2014</td>
+
+                <td>
+                  <i class="fa-solid fa-star"></i>
+
+                  8.6
+                </td>
+
+                <td>
+                  <span class="pending"> Pending </span>
+                </td>
+
+                <td>
+                  <div class="actions">
+                    <button>
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-pen"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-trash"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#1003</td>
+
+                <td>
+                  <img
+                    src="/public/movies-poster/Untitled design (7).jpg"
+                    class="movie-thumb"
+                    alt=""
+                  />
+                </td>
+
+                <td>The Dark Knight</td>
+
+                <td>Action, Crime</td>
+
+                <td>18 Jul 2008</td>
+
+                <td>
+                  <i class="fa-solid fa-star"></i>
+
+                  9.0
+                </td>
+
+                <td>
+                  <span class="published"> Published </span>
+                </td>
+
+                <td>
+                  <div class="actions">
+                    <button>
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-pen"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-trash"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#1005</td>
+
+                <td>
+                  <img
+                    src="/public/movies-poster/Untitled design (12).jpg"
+                    class="movie-thumb"
+                    alt=""
+                  />
+                </td>
+
+                <td>Jhon Wick</td>
+
+                <td>Action, Crime</td>
+
+                <td>18 Jul 2008</td>
+
+                <td>
+                  <i class="fa-solid fa-star"></i>
+
+                  9.8
+                </td>
+
+                <td>
+                  <span class="published"> Published </span>
+                </td>
+
+                <td>
+                  <div class="actions">
+                    <button>
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-pen"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-trash"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#1005</td>
+
+                <td>
+                  <img
+                    src="/public/movies-poster/Untitled design (8).jpg"
+                    class="movie-thumb"
+                    alt=""
+                  />
+                </td>
+
+                <td>Spider Man</td>
+
+                <td>Action</td>
+
+                <td>18 Jul 2003</td>
+
+                <td>
+                  <i class="fa-solid fa-star"></i>
+
+                  8.9
+                </td>
+
+                <td>
+                  <span class="pending"> Pending </span>
+                </td>
+
+                <td>
+                  <div class="actions">
+                    <button>
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-pen"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-trash"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td>#1005</td>
+
+                <td>
+                  <img
+                    src="/public/movies-poster/Untitled design (6).jpg"
+                    class="movie-thumb"
+                    alt=""
+                  />
+                </td>
+
+                <td>Jumpers</td>
+
+                <td>Animation</td>
+
+                <td>18 Jul 2025</td>
+
+                <td>
+                  <i class="fa-solid fa-star"></i>
+
+                  8.7
+                </td>
+
+                <td>
+                  <span class="pending"> Pending </span>
+                </td>
+
+                <td>
+                  <div class="actions">
+                    <button>
+                      <i class="fa-solid fa-eye"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-pen"></i>
+                    </button>
+
+                    <button>
+                      <i class="fa-solid fa-trash"></i>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="table-footer">
+            <p class="table-info">Showing 1 to 5 of 4,250 entries</p>
+
+            <div class="pagination">
+              <button>
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <button class="active">1</button>
+              <button>2</button>
+              <button>3</button>
+              <button>...</button>
+              <button>850</button>
+              <button>
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- </section> -->
+      </main>
+    </div>
+    <!-- </div> -->
+    <script src="dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connexion - CineSphere</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/css/logins.css" />
+    <link rel="icon" type="image/x-icon" href="/public/logoicon.svg" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="gauche">
+        <div class="logobox"><img src="/public/logo.png" alt="logo" /></div>
+        <h1 class="titre">Cine<span>Sphere</span></h1>
+        <p class="soustitre">
+          <i class="fas fa-clapperboard"></i> Movie & Entertainment Platform
+        </p>
+        <div class="badges">
+          <div class="badge"><i class="fas fa-star"></i> Top Films</div>
+          <div class="badge"><i class="fas fa-ticket"></i> Billetterie</div>
+          <div class="badge"><i class="fas fa-bowl-food"></i> Streaming</div>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <div class="num">10K+</div>
+            <div class="lbl">Films</div>
+          </div>
+          <div class="stat">
+            <div class="num">50K+</div>
+            <div class="lbl">Utilisateurs</div>
+          </div>
+          <div class="stat">
+            <div class="num">4.9</div>
+            <div class="lbl">Note</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="droite">
+        <div class="moblogo">
+          <div class="moblogoicon">
+            <img src="/public/logo.png" alt="logo" />
+          </div>
+          <h1>Cine<span>Sphere</span></h1>
+          <p>
+            <i class="fas fa-clapperboard"></i> Movie & Entertainment Platform
+          </p>
+        </div>
+
+        <div class="carte">
+          <div class="entete">
+            <h2>Connexion</h2>
+            <p>Connectez-vous a votre compte CineSphere</p>
+          </div>
+
+          <form action="/src/dashboardadmin.html" method="get">
+            <div class="groupe">
+              <label for="email">Adresse email</label>
+              <div class="champ">
+                <i class="fas fa-envelope icon"></i>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="input"
+                  placeholder="exemple@email.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="groupe">
+              <label for="password">Mot de passe</label>
+              <div class="champ">
+                <i class="fas fa-lock icon"></i>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  class="input"
+                  placeholder="Votre mot de passe"
+                  minlength="6"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="options">
+              <label
+                ><input type="checkbox" name="remember" /> Se souvenir de
+                moi</label
+              >
+              <a href="forgot-password.html">Mot de passe oublié ?</a>
+            </div>
+
+            <button type="submit" class="btn1">
+              <i class="fas fa-right-to-bracket"></i> Se connecter
+            </button>
+          </form>
+
+          <div class="separ">ou continuer avec</div>
+
+          <div class="socialbtns">
+            <button type="button" class="btnsoc">
+              <i class="fab fa-google"></i> Google
+            </button>
+            <button type="button" class="btnsoc">
+              <i class="fab fa-facebook-f"></i> Facebook
+            </button>
+          </div>
+
+          <div class="carte-footer">
+            Pas encore de compte ? <a href="register.html">Créer un compte</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

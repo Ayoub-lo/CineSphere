@@ -1,0 +1,441 @@
+/* cineSphere css - films plateforme */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0B0F1E;
+  color: #FFFFFF;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul { list-style: none; }
+
+/* la page */
+.page {
+  min-height: 100vh;
+  display: flex;
+}
+
+/* cote gauche */
+.gauche {
+  display: none;
+  width: 45%;
+  background: #151B2E;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+/* cote droit */
+.droite {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 24px;
+}
+
+/* logo */
+.logobox {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 16px;
+}
+
+.logobox img {
+  width: 100%;
+  height: 100%;
+}
+
+.titre {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.titre span {
+  color: #8B5CFF;
+}
+
+.soustitre {
+  color: #B7BED3;
+  margin-bottom: 32px;
+  font-size: 15px;
+}
+
+/* les badges */
+.badges {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.badge {
+  padding: 5px 12px;
+  border: 1px solid #2A3358;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #B7BED3;
+}
+
+/* les statss */
+.stats {
+  display: flex;
+  gap: 16px;
+}
+
+.stat {
+  text-align: center;
+  padding: 8px 16px;
+  border: 1px solid #2A3358;
+  border-radius: 8px;
+}
+
+.num {
+  font-size: 19px;
+  font-weight: bold;
+  color: #8B5CFF;
+}
+
+.lbl {
+  font-size: 10px;
+  color: #7B849E;
+}
+
+/* logo mobile */
+.moblogo {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.moblogoicon {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 8px;
+}
+
+.moblogoicon img {
+  width: 100%;
+  height: 100%;
+}
+
+.moblogo h1 {
+  font-size: 26px;
+}
+
+.moblogo h1 span {
+  color: #8B5CFF;
+}
+
+.moblogo p {
+  color: #B7BED3;
+  font-size: 12px;
+}
+
+/* la carte */
+.carte {
+  background: #151B2E;
+  border: 1px solid #2A3358;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+}
+
+.entete {
+  margin-bottom: 24px;
+}
+
+.entete h2 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.entete p {
+  color: #7B849E;
+  font-size: 14px;
+}
+
+.entete.center {
+  text-align: center;
+}
+
+/* icone ronde */
+.icone {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.iconrond {
+  width: 60px;
+  height: 60px;
+  background: #8B5CFF;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconrond i {
+  color: #FFFFFF;
+  font-size: 21px;
+}
+
+/* les champs */
+.groupe {
+  margin-bottom: 16px;
+}
+
+.groupe label {
+  display: block;
+  color: #B7BED3;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.champ {
+  position: relative;
+}
+
+.champ .icon {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  color: #5E667D;
+}
+
+.input {
+  width: 100%;
+  background: #0B0F1E;
+  border: 1px solid #2A3358;
+  border-radius: 8px;
+  padding: 10px 12px 10px 36px;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.input:focus {
+  border-color: #8B5CFF;
+  outline: none;
+}
+
+/* select menu */
+.selectmenu {
+  width: 100%;
+  background: #0B0F1E;
+  border: 1px solid #2A3358;
+  border-radius: 8px;
+  padding: 10px 12px 10px 36px;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.selectmenu:focus {
+  border-color: #8B5CFF;
+  outline: none;
+}
+
+/* options souvenir */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #7B849E;
+}
+
+.options a {
+  color: #8B5CFF;
+}
+
+/* boutton principal */
+.btn1 {
+  width: 100%;
+  padding: 12px;
+  background: #6C4CFF;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: center;
+  display: inline-block;
+}
+
+.btn1:hover {
+  background: #8B5CFF;
+}
+
+/* le separateur ou */
+.separ {
+  text-align: center;
+  color: #5E667D;
+  font-size: 13px;
+  margin: 20px 0;
+}
+
+/* bouttons sociaux */
+.socialbtns {
+  display: flex;
+  gap: 10px;
+}
+
+.btnsoc {
+  flex: 1;
+  padding: 10px;
+  background: #0B0F1E;
+  border: 1px solid #2A3358;
+  border-radius: 8px;
+  color: #B7BED3;
+  font-size: 14px;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: center;
+}
+
+.btnsoc:hover {
+  border-color: #8B5CFF;
+}
+
+/* footer de carte */
+.carte-footer {
+  text-align: center;
+  margin-top: 24px;
+  color: #7B849E;
+  font-size: 14px;
+}
+
+.carte-footer a {
+  color: #8B5CFF;
+}
+
+/* lien retour */
+.retour {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.retour a {
+  color: #8B5CFF;
+  font-size: 14px;
+}
+
+/* conditions */
+.conditions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: #7B849E;
+  font-size: 14px;
+}
+
+.conditions a {
+  color: #8B5CFF;
+}
+
+/* 2 colones */
+.row2col {
+  display: flex;
+  gap: 16px;
+}
+
+.row2col .groupe {
+  flex: 1;
+}
+
+/* baniere info */
+.banner {
+  background: #1F1638;
+  border: 1px solid #6C4CFF;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #B7BED3;
+}
+
+/* page succes */
+.succes {
+  text-align: center;
+}
+
+.succes h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.succes p {
+  color: #B7BED3;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.succes .hint {
+  color: #7B849E;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.succesicon {
+  width: 60px;
+  height: 60px;
+  background: #22C55E;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.succesicon i {
+  color: #FFFFFF;
+  font-size: 22px;
+}
+
+/* les avantages */
+.avantages {
+  margin-bottom: 24px;
+}
+
+.avantage {
+  color: #B7BED3;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+/* conseil petit */
+.conseil {
+  font-size: 12px;
+  color: #5E667D;
+  margin-top: 4px;
+}
+
+/* ===== responsive ===== */
+@media (min-width: 768px) {
+  .gauche { display: flex; }
+  .moblogo { display: none; }
+}
+
+@media (max-width: 480px) {
+  .row2col { flex-direction: column; }
+  .socialbtns { flex-direction: column; }
+  .options { flex-direction: column; gap: 8px; align-items: flex-start; }
+}
